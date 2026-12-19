@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Page copy and image references live in `src/lib/site-content.ts`; section components under `src/components/home/` only lay it out. Why: the owner's wording changes without touching layout.
+- Photos are Lovable CDN assets imported through their `src/assets/*.asset.json` pointers. Why: keeps media out of the repo.
+- Colors, fonts and the sticker/cut-line utilities are tokens in `src/styles.css`; no hard-coded color classes in components. Why: the owner requires a bright, no-dark palette site-wide.
