@@ -19,7 +19,7 @@ export function Logo() {
     <a href="#top" className="flex items-center gap-2.5" aria-label="Manhattan Decals home">
       <span
         aria-hidden
-        className="grid h-10 w-10 -rotate-6 place-items-center rounded-xl bg-primary font-display text-sm font-extrabold text-sun ring-4 ring-card shadow-sticker"
+        className="grid h-10 w-10 shrink-0 -rotate-6 place-items-center rounded-xl bg-primary font-display text-sm font-extrabold text-sun ring-4 ring-card shadow-sticker"
       >
         MD
       </span>
